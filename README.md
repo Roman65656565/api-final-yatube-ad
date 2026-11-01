@@ -54,6 +54,5 @@ http://127.0.0.1:8000/redoc/
 
 ## Автор
 
-Ивайкин Юрий, студент 29 когорты Факультета Бэкэнд-разработки, Яндекс.Практикум
-* skeirorama@gmail.com
-* https://vk.com/yorriyurri
+Анюхин Роман, студент
+* roman.anuihin@gmail.com
